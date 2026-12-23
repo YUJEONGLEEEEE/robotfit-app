@@ -3,6 +3,7 @@
 **English** | [한국어](README.ko.md)
 
 [![TestFlight](https://img.shields.io/badge/TestFlight-Try_RobotFit-0D96F6?logo=apple)](https://testflight.apple.com/join/nmvxqKDj)
+[![Website](https://img.shields.io/badge/Website-Live_page-E65708?logo=githubpages&logoColor=white)](https://yujeongleeeee.github.io/robotfit-app/)
 ![Platform](https://img.shields.io/badge/platform-iOS_17+-black?logo=apple)
 ![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift)
 
@@ -10,6 +11,8 @@
 
 RobotFit started at the 2026 K-Food Tech Hackathon and is still in development.
 The source code is kept private. This repository introduces the app, with screenshots, a demo and the design behind it.
+
+**Live page:** try the fit check with the real robot catalog → [yujeongleeeee.github.io/robotfit-app](https://yujeongleeeee.github.io/robotfit-app/)
 
 <p align="center">
   <img src="docs/images/placement.gif" width="480" alt="A frying robot placed in the owner's 3D kitchen, going through its four steps">

@@ -3,6 +3,7 @@
 [English](README.md) | **한국어**
 
 [![TestFlight](https://img.shields.io/badge/TestFlight-Try_RobotFit-0D96F6?logo=apple)](https://testflight.apple.com/join/nmvxqKDj)
+[![Website](https://img.shields.io/badge/Website-Live_page-E65708?logo=githubpages&logoColor=white)](https://yujeongleeeee.github.io/robotfit-app/)
 ![Platform](https://img.shields.io/badge/platform-iOS_17+-black?logo=apple)
 ![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift)
 
@@ -10,6 +11,8 @@
 
 2026 K-푸드테크 해커톤에서 시작해 지금도 개발하고 있습니다.
 소스 코드는 비공개이며, 이 저장소에서는 앱의 화면과 시연, 설계 내용을 소개합니다.
+
+**소개 페이지:** 실제 로봇 카탈로그로 적합성 체험하기 → [yujeongleeeee.github.io/robotfit-app](https://yujeongleeeee.github.io/robotfit-app/)
 
 <p align="center">
   <img src="docs/images/placement.gif" width="480" alt="사장님 주방 3D 화면에 튀김 로봇을 배치하고 작업 4단계를 보여 주는 장면">
