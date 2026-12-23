@@ -88,9 +88,9 @@ Team **RobotRamsay (로봇램지)**, 2026 K-Food Tech Hackathon
 
 | | Name | GitHub |
 |---|---|---|
-| <img src="https://github.com/urH97.png" width="48" alt="urH97"> | Heung Chan Joo | [@urH97](https://github.com/urH97) |
 | <img src="https://github.com/lke6375.png" width="48" alt="lke6375"> | Kyeong eun Lee | [@lke6375](https://github.com/lke6375) |
 | <img src="https://github.com/YUJEONGLEEEEE.png" width="48" alt="YUJEONGLEEEEE"> | Yujeong Lee | [@YUJEONGLEEEEE](https://github.com/YUJEONGLEEEEE) |
+| <img src="https://github.com/urH97.png" width="48" alt="urH97"> | Heung Chan Joo | [@urH97](https://github.com/urH97) |
 
 ## My role
 
