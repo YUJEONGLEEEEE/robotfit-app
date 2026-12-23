@@ -75,12 +75,41 @@ iOS app ──photos──▶ Server API (Cloudflare Pages Functions) ──▶ 
 ## Development
 
 - About 7,800 lines of Swift in 37 files
-- 98 commits and 33 merged pull requests, using a branch and pull request flow for every change
+- 100+ commits and 30+ merged pull requests, using a branch and pull request flow for every change
 - Started during the 2026 K-Food Tech Hackathon (Oct 31 – Nov 1, 2026), demoed there, and developed further afterwards
 
 ## Roadmap
 
 - **iPad support** for LiDAR iPad Pro models, with layouts for larger screens and landscape.
+
+## Team
+
+Team **RobotRamsay (로봇램지)**, 2026 K-Food Tech Hackathon
+
+| | Name | GitHub |
+|---|---|---|
+| <img src="https://github.com/urH97.png" width="48" alt="urH97"> | Heung Chan Joo | [@urH97](https://github.com/urH97) |
+| <img src="https://github.com/lke6375.png" width="48" alt="lke6375"> | Kyeong eun Lee | [@lke6375](https://github.com/lke6375) |
+| <img src="https://github.com/YUJEONGLEEEEE.png" width="48" alt="YUJEONGLEEEEE"> | Yujeong Lee | [@YUJEONGLEEEEE](https://github.com/YUJEONGLEEEEE) |
+
+## My role
+
+**Product planning (AI-assisted)**
+- Defined the problem and persona from public statistics: owners skip robots mainly because they cannot check the fit for their own kitchen.
+- Designed the rule-based cost model (labor savings, payback period, voucher scenarios), showing every assumption and its source.
+- Used Claude and ChatGPT for market and statistics research and to review the cost model's assumptions, then checked every figure against the original public sources.
+- Used [Manyfast](https://manyfast.io), an AI product planning tool, to merge the team's three planning documents into one spec: PRD, requirements, features, policies, a user flow and 15 wireframe screens.
+- Reviewed every generated item against the team's decisions and corrected numbers, flows and button links by hand.
+
+**UI design (AI-assisted)**
+- Designed every app screen with AI design tools, on top of the team's design system.
+- Wrote design prompts from the user flow and wireframes, compared the variations and picked one per screen.
+- Refined the chosen designs in SwiftUI against Apple's Human Interface Guidelines: spacing, type, states and accessibility.
+
+**Development (sole developer)**
+- Built the iOS app in SwiftUI: photo diagnosis, LiDAR kitchen scan, 3D robot placement and an on-device decision engine.
+- Built the server API on Cloudflare Pages Functions for AI photo analysis and place search, keeping all API keys off the device.
+- Built the robot catalog (5 robots × 24 fields) and the source data behind every calculation.
 
 ## Try it
 
