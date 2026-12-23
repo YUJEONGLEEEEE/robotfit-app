@@ -88,9 +88,9 @@ iOS 앱 ──사진──▶ 서버 API (Cloudflare Pages Functions) ──▶ 
 
 | | 이름 | GitHub |
 |---|---|---|
-| <img src="https://github.com/urH97.png" width="48" alt="urH97"> | 주흥찬 | [@urH97](https://github.com/urH97) |
 | <img src="https://github.com/lke6375.png" width="48" alt="lke6375"> | 이경은 | [@lke6375](https://github.com/lke6375) |
 | <img src="https://github.com/YUJEONGLEEEEE.png" width="48" alt="YUJEONGLEEEEE"> | 이유정 | [@YUJEONGLEEEEE](https://github.com/YUJEONGLEEEEE) |
+| <img src="https://github.com/urH97.png" width="48" alt="urH97"> | 주흥찬 | [@urH97](https://github.com/urH97) |
 
 ## 내 역할
 
