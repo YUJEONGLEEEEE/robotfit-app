@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RobotFit · Food robots that fit the kitchen</title>
+<meta name="description" content="RobotFit is an iOS app that tells small restaurant owners whether a food robot fits their kitchen, or honestly says it is not recommended.">
+<meta property="og:title" content="RobotFit · Food robots that fit the kitchen">
+<meta property="og:description" content="An iOS app that checks whether a food robot fits a small restaurant's kitchen, menu and workload.">
+<meta property="og:image" content="images/app-icon.png">
+<link rel="icon" href="images/app-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('rf-lang'); } catch (e) {}
+  var l = saved || ((navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en');
+  document.documentElement.dataset.l = l;
+  document.documentElement.lang = l;
+})();
+</script>
+</head>
+<body>
+
+<header class="bar" id="top">
+  <a class="mark" href="#top" aria-label="RobotFit home">
+    <img src="images/app-icon.png" alt="" width="32" height="32">
+    <span>RobotFit</span>
+  </a>
+  <nav class="links" aria-label="Sections">
+    <a class="link" href="#problem"><span lang="en">Problem</span><span lang="ko">문제</span></a>
+    <a class="link" href="#check"><span lang="en">Fit check</span><span lang="ko">적합성 체험</span></a>
+    <a class="link" href="#features"><span lang="en">Features</span><span lang="ko">기능</span></a>
+    <a class="link" href="#role"><span lang="en">My role</span><span lang="ko">내 역할</span></a>
+  </nav>
+  <div class="bar-end">
+    <button class="lang" type="button" data-lang-toggle aria-label="Switch language">
+      <span lang="en">한국어</span><span lang="ko">English</span>
+    </button>
+    <a class="button" href="https://testflight.apple.com/join/nmvxqKDj">
+      <span lang="en">Try the beta</span><span lang="ko">베타 체험</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" data-ink="#111111" data-bg="#F2F3F5" aria-labelledby="hero-title">
+  <div class="hero-stage">
+    <div class="hero-title hero-low" aria-hidden="true"></div>
+    <h1 id="hero-title" class="hero-title" aria-label="RobotFit">
+      <span class="hero-copy hero-copy--top"><span>ROBOT</span><span>FIT</span></span>
+    </h1>
+    <p class="hero-sub" data-rise>
+      <span lang="en">An iOS app that tells a small restaurant whether a food robot fits its kitchen, or says plainly that it does not.</span>
+      <span lang="ko">작은 식당 주방에 식품 로봇이 맞는지 알려 주고, 맞지 않으면 솔직하게 말해 주는 iOS 앱입니다.</span>
+    </p>
+  </div>
+  <div class="hero-demo">
+    <figure class="demo" data-reveal>
+      <img src="images/placement.gif" width="600" height="448" alt="A frying robot placed in the owner's 3D kitchen, moving a tray, frying, shaking and draining">
+      <figcaption>
+        <span lang="en">A frying robot placed in a scanned kitchen, running its four steps: tray, fry, shake, drain.</span>
+        <span lang="ko">스캔한 주방에 튀김 로봇을 배치하면 일하는 순서(트레이 이동, 튀김, 흔들기, 기름 털기)가 움직임으로 보입니다.</span>
+      </figcaption>
+    </figure>
+    <ul class="facts" data-reveal>
+      <li><strong>iOS 17+</strong><span lang="en">SwiftUI, RoomPlan, SceneKit</span><span lang="ko">SwiftUI, RoomPlan, SceneKit</span></li>
+      <li><strong>5 × 24</strong><span lang="en">robots and fields in the catalog</span><span lang="ko">로봇 5종, 항목 24개 카탈로그</span></li>
+      <li><strong>2026</strong><span lang="en">started at the K-Food Tech Hackathon</span><span lang="ko">K-푸드테크 해커톤에서 시작</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="problem" id="problem" data-ink="#F2F3F5" aria-labelledby="problem-title">
+  <div class="problem-text">
+    <h2 id="problem-title" class="h2" data-reveal>
+      <span lang="en">Fit, not price.</span><span lang="ko">가격보다 적합성.</span>
+    </h2>
+    <p class="statement" data-reveal>
+      <span lang="en">Food robots are spreading, yet few small restaurants use one. Owners cannot tell before buying whether a robot suits their own kitchen, menu and workload, and the only people to ask are the sellers.</span>
+      <span lang="ko">식품 로봇은 늘고 있지만 쓰는 작은 식당은 드뭅니다. 사장님은 사기 전에 우리 주방·메뉴·작업량에 맞는지 알 수 없고, 물어볼 곳은 판매자뿐입니다.</span>
+    </p>
+    <p class="body" data-reveal>
+      <span lang="en">RobotFit answers from the owner's side, with rules anyone can check: every verdict shows the criterion, the number and the source behind it.</span>
+      <span lang="ko">로봇핏은 사장님 입장에서, 누구나 확인할 수 있는 규칙으로 답합니다. 모든 판정에 기준과 숫자, 출처를 함께 보여 줍니다.</span>
+    </p>
+  </div>
+  <div class="problem-pics">
+    <img class="chip chip--a" data-reveal src="images/start.png" width="460" height="1000" loading="lazy" alt="RobotFit start screen inviting the owner to check their kitchen">
+    <img class="chip chip--b" data-reveal src="images/not-recommended.png" width="460" height="1000" loading="lazy" alt="A result screen that says the robot is not recommended and explains why">
+  </div>
+</section>
+
+<section class="check" id="check" data-state="fit" data-ink="#FFFFFF" aria-labelledby="check-title">
+  <div class="check-head">
+    <h2 id="check-title" class="h3">
+      <span class="check-count" data-count>3</span><span lang="en"><span data-word-en> robots fit.</span></span><span lang="ko"><span data-word-ko>대 설치 가능.</span></span>
+    </h2>
+    <p class="check-note">
+      <span lang="en">Try the space and utility checks from the app with the real catalog. Sample store: a chicken shop with a fry line 110 cm deep.</span>
+      <span lang="ko">앱의 공간·설비 판정을 실제 카탈로그로 체험해 보세요. 예시 가게: 튀김 라인 깊이 110cm인 치킨집.</span>
+    </p>
+  </div>
+
+  <div class="dial" data-ui>
+    <label class="dial-label" for="width">
+      <span lang="en">Fry line width</span><span lang="ko">튀김 라인 폭</span>
+    </label>
+    <output class="dial-value" for="width" data-width-out>280 cm</output>
+    <input class="dial-range" id="width" type="range" min="150" max="320" step="5" value="280" data-width>
+    <div class="hood" role="group" aria-label="Exhaust hood">
+      <span class="hood-label"><span lang="en">Exhaust hood</span><span lang="ko">배기 후드</span></span>
+      <button type="button" class="seg" aria-pressed="true" data-hood="1"><span lang="en">Yes</span><span lang="ko">있음</span></button>
+      <button type="button" class="seg" aria-pressed="false" data-hood="0"><span lang="en">No</span><span lang="ko">없음</span></button>
+    </div>
+  </div>
+
+  <ol class="verdicts" data-ui aria-live="polite" data-verdicts>
+    <li data-robot="tuiibot-3"><span class="v-name"><span lang="en">TuiiBot 3</span><span lang="ko">튀봇 3구</span></span><span class="v-tag">271 × 89.5 cm</span><span class="v-out"></span></li>
+    <li data-robot="tuiibot-2"><span class="v-name"><span lang="en">TuiiBot 2</span><span lang="ko">튀봇 2구</span></span><span class="v-tag">196 × 89.5 cm</span><span class="v-out"></span></li>
+    <li data-robot="neuromeka"><span class="v-name"><span lang="en">Neuromeka Frying</span><span lang="ko">뉴로메카 프라잉</span></span><span class="v-tag">217 × 100 cm</span><span class="v-out"></span></li>
+    <li data-robot="doosan"><span class="v-name"><span lang="en">Doosan Frying</span><span lang="ko">두산 튀김 솔루션</span></span><span class="v-tag">—</span><span class="v-out"></span></li>
+    <li data-robot="robarte"><span class="v-name"><span lang="en">Robart-E</span><span lang="ko">로보아르테 Robart-E</span></span><span class="v-tag">—</span><span class="v-out"></span></li>
+  </ol>
+  <p class="check-source">
+    <span lang="en">Sizes from public sources (Korea Smart Store listings, manufacturer catalogs), checked Oct 2026. Verdicts apply to the sample store only. Not affiliated with any manufacturer.</span>
+    <span lang="ko">크기는 공개 자료(스마트상점 제품 정보, 제조사 카탈로그) 기준이며 2026년 10월에 확인했습니다. 판정은 예시 가게 기준이고, 각 제조사와는 관련이 없습니다.</span>
+  </p>
+  <noscript><p class="check-note">Turn on JavaScript to try the fit check.</p></noscript>
+</section>
+
+<section class="features" id="features" data-ink="#111111" aria-labelledby="features-title">
+  <ul class="feat" data-feat>
+    <li class="feat-row feat-row--head">
+      <h2 id="features-title" class="feat-name feat-soft"><span lang="en">What it does</span><span lang="ko">하는 일</span></h2>
+    </li>
+    <li class="feat-row is-on" data-shot="images/photo-analysis.png">
+      <h3 class="feat-name" tabindex="0"><span lang="en">Kitchen diagnosis</span><span lang="ko">주방 진단</span></h3>
+      <p class="feat-desc"><span lang="en">Reads menu and kitchen photos, scans the kitchen in 3D on LiDAR devices, and finds the bottleneck from daily sales.</span><span lang="ko">메뉴판·주방 사진을 읽고, LiDAR 기기에서는 주방을 3D로 스캔하며, 하루 판매량으로 병목 공정을 찾습니다.</span></p>
+      <img class="feat-thumb" src="images/photo-analysis.png" width="460" height="1000" loading="lazy" alt="Photo analysis screen">
+    </li>
+    <li class="feat-row" data-shot="images/recommend.png">
+      <h3 class="feat-name" tabindex="0"><span lang="en">Robot matching</span><span lang="ko">로봇 매칭</span></h3>
+      <p class="feat-desc"><span lang="en">Filters robots by process, space, power, hood and throughput, explains every criterion and places them in the 3D kitchen.</span><span lang="ko">공정·공간·전원·후드·처리량으로 로봇을 거르고, 기준마다 이유를 밝히며 3D 주방에 배치합니다.</span></p>
+      <img class="feat-thumb" src="images/recommend.png" width="460" height="1000" loading="lazy" alt="Robot recommendation screen">
+    </li>
+    <li class="feat-row" data-shot="images/basis.png">
+      <h3 class="feat-name" tabindex="0"><span lang="en">Cost and payback</span><span lang="ko">비용과 회수 기간</span></h3>
+      <p class="feat-desc"><span lang="en">Labor savings, monthly cost and payback period, with regional voucher support and every assumption shown.</span><span lang="ko">줄어드는 인건비, 월 비용, 회수 기간을 지역 바우처까지 반영해 계산하고 모든 가정값을 보여 줍니다.</span></p>
+      <img class="feat-thumb" src="images/basis.png" width="460" height="1000" loading="lazy" alt="How the cost was calculated">
+    </li>
+    <li class="feat-row" data-shot="images/quote.png">
+      <h3 class="feat-name" tabindex="0"><span lang="en">Quotes</span><span lang="ko">견적 비교</span></h3>
+      <p class="feat-desc"><span lang="en">Compares purchase and rental options side by side and keeps a history of the quotes the owner viewed.</span><span lang="ko">구입과 렌탈 조건을 나란히 비교하고, 확인한 견적을 기록으로 남깁니다.</span></p>
+      <img class="feat-thumb" src="images/quote.png" width="460" height="1000" loading="lazy" alt="Quote comparison screen">
+    </li>
+    <li class="feat-row" data-shot="images/report.png">
+      <h3 class="feat-name" tabindex="0"><span lang="en">Store and report</span><span lang="ko">가게와 리포트</span></h3>
+      <p class="feat-desc"><span lang="en">Store registration with place and address search, an impact report, and every data source with its license.</span><span lang="ko">장소·주소 검색으로 가게를 등록하고, 성과 리포트와 모든 데이터의 출처·라이선스를 제공합니다.</span></p>
+      <img class="feat-thumb" src="images/report.png" width="460" height="1000" loading="lazy" alt="Impact report screen">
+    </li>
+  </ul>
+  <figure class="feat-shot" aria-hidden="true">
+    <img src="images/photo-analysis.png" width="460" height="1000" alt="" data-feat-shot>
+  </figure>
+</section>
+
+<section class="flow" id="flow" aria-labelledby="flow-title">
+  <div class="flow-field flow-field--a" data-ink="#111111">
+    <h2 id="flow-title" class="flow-title"><span lang="en">How it works</span><span lang="ko">이렇게 동작해요</span></h2>
+    <img class="flow-card" data-reveal src="images/photo-analysis.png" width="460" height="1000" loading="lazy" alt="Photos of the menu and kitchen being analysed">
+    <p class="flow-say"><span lang="en">First, photos of the menu and the kitchen.</span><span lang="ko">먼저 메뉴판과 주방 사진을 올립니다.</span></p>
+  </div>
+  <div class="flow-field flow-field--b" data-ink="#F2F3F5">
+    <img class="flow-card" data-reveal src="images/kitchen-confirm.png" width="460" height="1000" loading="lazy" alt="The kitchen layout confirmed in 3D">
+    <p class="flow-say"><span lang="en">Then the kitchen, measured in 3D.</span><span lang="ko">주방을 3D로 재고 구조를 확인합니다.</span></p>
+  </div>
+  <div class="flow-field flow-field--c" data-ink="#111111">
+    <img class="flow-card" data-reveal src="images/diagnosis.png" width="460" height="1000" loading="lazy" alt="Diagnosis showing the bottleneck process">
+    <p class="flow-say"><span lang="en">Then the bottleneck, from daily sales.</span><span lang="ko">하루 판매량으로 병목을 찾습니다.</span></p>
+  </div>
+  <div class="flow-field flow-field--d" data-ink="#FFFFFF">
+    <img class="flow-card" data-reveal src="images/compare.png" width="460" height="1000" loading="lazy" alt="Two matching robots compared">
+    <p class="flow-say"><span lang="en">Last, robots that fit, or none at all.</span><span lang="ko">맞는 로봇을 비교하거나, 없다고 답합니다.</span></p>
+  </div>
+</section>
+
+<section class="decide" id="decisions" data-ink="#F2F3F5" aria-labelledby="decide-title">
+  <h2 id="decide-title" class="h2" data-reveal><span lang="en">Built to be checked</span><span lang="ko">확인할 수 있게</span></h2>
+  <div class="decide-list">
+    <div class="decide-item" data-reveal>
+      <h3 class="h4"><span lang="en">Explainable results</span><span lang="ko">설명할 수 있는 결과</span></h3>
+      <p><span lang="en">Image analysis only turns photos into structured data. Every verdict and amount comes from public, rule-based formulas, so each result shows why.</span><span lang="ko">사진 분석은 사진을 구조화된 데이터로 바꾸는 데에만 씁니다. 모든 판정과 금액은 공개된 규칙 기반 공식으로 계산해 결과마다 이유를 보여 줍니다.</span></p>
+    </div>
+    <div class="decide-item" data-reveal>
+      <h3 class="h4"><span lang="en">"Not recommended" is an answer</span><span lang="ko">"도입 비추천"도 답이다</span></h3>
+      <p><span lang="en">If a robot does not pay off for a store, the app says so, and shows the conditions under which it would.</span><span lang="ko">로봇이 가게에 이득이 되지 않으면 그렇게 알려 주고, 어떤 조건이면 달라지는지 보여 줍니다.</span></p>
+    </div>
+    <div class="decide-item" data-reveal>
+      <h3 class="h4"><span lang="en">No secrets in the app</span><span lang="ko">앱에 키를 두지 않는다</span></h3>
+      <p><span lang="en">The app holds no API keys. Photo analysis and place search go through a server API that keeps the keys.</span><span lang="ko">앱에는 API 키가 없습니다. 사진 분석과 장소 검색은 키를 보관하는 서버 API를 거칩니다.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="stack" id="stack" data-ink="#111111" aria-labelledby="stack-title">
+  <h2 id="stack-title" class="h2" data-reveal><span lang="en">Under the hood</span><span lang="ko">구조와 기술</span></h2>
+  <ol class="pipe" data-reveal>
+    <li><strong><span lang="en">iOS app</span><span lang="ko">iOS 앱</span></strong><span lang="en">SwiftUI, RoomPlan, SceneKit. A rule-based engine on the device: workload, robot matching, cost and payback.</span><span lang="ko">SwiftUI, RoomPlan, SceneKit. 기기 안의 규칙 기반 엔진이 작업량, 로봇 매칭, 비용·회수 기간을 계산합니다.</span></li>
+    <li><strong><span lang="en">Server API</span><span lang="ko">서버 API</span></strong><span lang="en">Cloudflare Pages Functions. Receives photos and search queries, and keeps every key off the device.</span><span lang="ko">Cloudflare Pages Functions. 사진과 검색 요청을 받고, 모든 키를 앱 밖에 둡니다.</span></li>
+    <li><strong><span lang="en">Outside services</span><span lang="ko">외부 서비스</span></strong><span lang="en">A multimodal AI API reads the photos; a place and address search finds the store.</span><span lang="ko">multimodal AI API가 사진을 읽고, 장소·주소 검색으로 가게를 찾습니다.</span></li>
+  </ol>
+  <dl class="nums-row">
+    <div data-reveal><dt><span lang="en">lines of Swift</span><span lang="ko">Swift 코드 줄 수</span></dt><dd>7,800</dd></div>
+    <div data-reveal><dt><span lang="en">Swift files</span><span lang="ko">Swift 파일</span></dt><dd>37</dd></div>
+    <div data-reveal><dt><span lang="en">commits</span><span lang="ko">커밋</span></dt><dd>100+</dd></div>
+    <div data-reveal><dt><span lang="en">merged pull requests</span><span lang="ko">병합된 PR</span></dt><dd>30+</dd></div>
+  </dl>
+  <p class="stack-more" data-reveal>
+    <span lang="en">Also: Observation, AuthenticationServices for Sign in with Apple, PhotosUI, AVFoundation and WebKit. Every change went through a branch and a pull request. Next: iPad support for LiDAR iPad Pro models.</span>
+    <span lang="ko">그 밖에 Observation, AuthenticationServices(Apple로 로그인), PhotosUI, AVFoundation, WebKit을 썼습니다. 모든 변경은 브랜치와 PR로 진행했습니다. 다음 계획은 LiDAR가 있는 iPad Pro 지원입니다.</span>
+  </p>
+</section>
+
+<section class="role" id="role" data-ink="#F2F3F5" data-bg="#111111" aria-labelledby="role-title">
+  <div class="panel">
+    <div class="panel-left">
+      <h2 id="role-title" class="h2"><span lang="en">Planned, designed and built</span><span lang="ko">기획부터 개발까지</span></h2>
+      <p class="panel-who">
+        <span lang="en">Yujeong Lee, sole iOS developer of team RobotRamsay at the 2026 K-Food Tech Hackathon.</span>
+        <span lang="ko">이유정. 2026 K-푸드테크 해커톤 팀 로봇램지의 iOS 개발 전담.</span>
+      </p>
+      <ul class="team">
+        <li><a href="https://github.com/lke6375"><img src="https://github.com/lke6375.png?size=96" width="48" height="48" loading="lazy" alt=""><span><span lang="en">Kyeong eun Lee</span><span lang="ko">이경은</span></span></a></li>
+        <li><a href="https://github.com/YUJEONGLEEEEE"><img src="https://github.com/YUJEONGLEEEEE.png?size=96" width="48" height="48" loading="lazy" alt=""><span><span lang="en">Yujeong Lee</span><span lang="ko">이유정</span></span></a></li>
+        <li><a href="https://github.com/urH97"><img src="https://github.com/urH97.png?size=96" width="48" height="48" loading="lazy" alt=""><span><span lang="en">Heung Chan Joo</span><span lang="ko">주흥찬</span></span></a></li>
+      </ul>
+      <img class="panel-icon" src="images/app-icon.png" width="512" height="512" loading="lazy" alt="RobotFit app icon, a robot face">
+    </div>
+    <div class="panel-right">
+      <div class="role-block">
+        <h3 class="h4"><span lang="en">Product planning, AI-assisted</span><span lang="ko">서비스 기획 (AI 활용)</span></h3>
+        <p data-reveal><span lang="en">Defined the problem and persona from public statistics and designed the rule-based cost model. Used Claude and ChatGPT for research and to review assumptions, then checked every figure against the original sources. Merged the team's three planning documents into one spec with Manyfast, and corrected every generated item by hand.</span><span lang="ko">공공 통계로 문제와 페르소나를 정의하고 규칙 기반 비용 모델을 설계했습니다. Claude와 ChatGPT로 자료를 조사하고 가정값을 검토한 뒤 모든 수치를 원문과 대조했습니다. Manyfast로 팀원 세 명의 기획 문서를 하나의 기획서로 통합하고, 생성된 항목을 하나씩 직접 고쳤습니다.</span></p>
+      </div>
+      <div class="role-block">
+        <h3 class="h4"><span lang="en">UI design, AI-assisted</span><span lang="ko">UI 디자인 (AI 활용)</span></h3>
+        <p data-reveal><span lang="en">Designed every screen with AI design tools on top of the team's design system: wrote the prompts from the user flow, compared variations, picked one per screen, then refined it in SwiftUI against Apple's Human Interface Guidelines.</span><span lang="ko">팀 디자인 시스템을 바탕으로 AI 디자인 도구로 모든 화면을 디자인했습니다. 유저플로우로 프롬프트를 쓰고, 시안을 비교해 화면마다 하나를 고른 뒤, SwiftUI로 옮기며 Apple HIG에 맞춰 다듬었습니다.</span></p>
+      </div>
+      <div class="role-block">
+        <h3 class="h4"><span lang="en">Development, sole developer</span><span lang="ko">개발 (전담)</span></h3>
+        <p data-reveal><span lang="en">Built the iOS app, the server API on Cloudflare Pages Functions, and the robot catalog of 5 robots × 24 fields with the source data behind every calculation.</span><span lang="ko">iOS 앱, Cloudflare Pages Functions 서버 API, 로봇 카탈로그(5종 × 항목 24개)와 모든 계산의 근거 데이터를 만들었습니다.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="try" data-ink="#111111" aria-labelledby="cta-title">
+  <div class="cta-text">
+  <h2 id="cta-title" class="cta-line">
+    <span lang="en">Check your own kitchen on</span><span lang="ko">우리 주방 확인은</span>
+    <a class="cta-button" href="https://testflight.apple.com/join/nmvxqKDj"><span lang="en">TestFlight</span><span lang="ko">TestFlight</span></a>
+  </h2>
+  <p class="cta-note">
+    <span lang="en">The link opens the public beta. Install TestFlight from the App Store first. Needs iOS 17; the 3D scan needs an iPhone with LiDAR.</span>
+    <span lang="ko">공개 베타 링크가 열립니다. App Store에서 TestFlight를 먼저 설치해 주세요. iOS 17 이상이 필요하고, 3D 스캔은 LiDAR가 있는 iPhone에서 됩니다.</span>
+  </p>
+  </div>
+  <figure class="qr" data-reveal>
+    <img src="images/testflight-qr.svg" width="290" height="290" loading="lazy" alt="QR code that opens the RobotFit TestFlight beta">
+    <figcaption><span lang="en">Scan with your iPhone camera</span><span lang="ko">iPhone 카메라로 스캔하세요</span></figcaption>
+  </figure>
+</section>
+
+</main>
+
+<footer class="foot" data-ink="#111111">
+  <div class="tile tile--say">
+    <p><span lang="en">RobotFit started at the 2026 K-Food Tech Hackathon and is still in development. The source code is private.</span><span lang="ko">로봇핏은 2026 K-푸드테크 해커톤에서 시작해 지금도 개발 중입니다. 소스 코드는 비공개입니다.</span></p>
+    <p class="tiny">© 2026 Yujeong Lee</p>
+  </div>
+  <nav class="tile tile--nav" aria-label="Footer">
+    <a class="link" href="#problem"><span lang="en">Problem</span><span lang="ko">문제</span></a>
+    <a class="link" href="#check"><span lang="en">Fit check</span><span lang="ko">적합성 체험</span></a>
+    <a class="link" href="#features"><span lang="en">Features</span><span lang="ko">기능</span></a>
+    <a class="link" href="#role"><span lang="en">My role</span><span lang="ko">내 역할</span></a>
+  </nav>
+  <div class="tile tile--when">
+    <p><span lang="en">Pohang, Oct 31 – Nov 1, 2026</span><span lang="ko">포항, 2026.10.31 – 11.1</span></p>
+    <p class="tiny"><span lang="en">K-Food Tech Hackathon final</span><span lang="ko">K-푸드테크 해커톤 본선</span></p>
+  </div>
+  <a class="tile tile--gh" href="https://github.com/YUJEONGLEEEEE/robotfit-app">
+    <span class="tiny">GitHub</span>
+    <span class="gh">robotfit-app</span>
+  </a>
+  <div class="tile tile--word" aria-hidden="true">RobotFit</div>
+  <a class="tile tile--go" href="https://testflight.apple.com/join/nmvxqKDj">
+    <span><span lang="en">Install the beta</span><span lang="ko">베타 설치하기</span></span>
+    <svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M10 38 38 10M16 10h22v22" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+  </a>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
